@@ -22,4 +22,4 @@
 ## Download & Releases
 
 Ready to dominate the battlefield? Head over to the [Releases](../../releases) page to download the latest version of the trainer and start using your free 7-day key.
-            
+             
